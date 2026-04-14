@@ -1,3 +1,5 @@
+MOHAMMED SULIMAN ROSHID W1991127
+
 # Smart Campus Sensor & Room Management API
 
 A RESTful API built with JAX-RS (Jersey) and Grizzly for managing campus rooms, sensors, and sensor readings as part of the university's "Smart Campus" initiative.
